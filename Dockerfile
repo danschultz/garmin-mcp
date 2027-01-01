@@ -7,7 +7,7 @@ FROM python:3.12-slim AS builder
 
 # Upstream commit to build (https://github.com/taxuspt/garmin_mcp).
 # Bumped automatically by .github/workflows/update-upstream.yml.
-ARG GARMIN_MCP_REF=a2ca5fcac34524b83814fe2fcf3d479f8a75983f
+ARG GARMIN_MCP_REF=6477f0ac60d83fb68a134133f2c33512f069bddd
 
 # Overrides upstream's garminconnect pin (==0.3.2 at the ref above). Versions
 # before 0.3.20 skip loading the mobile sign-in page before posting
